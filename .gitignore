@@ -40,4 +40,5 @@ server/uploads/*
 
 # Temp and test files
 server/temp/*
+!server/temp/.gitkeep
 server/test.wav

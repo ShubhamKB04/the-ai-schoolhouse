@@ -1,0 +1,43 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Dependencies and build output
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment files (secrets) - never push these
+.env
+.env.*
+!.env.example
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Uploaded textbooks (Phase 5)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Temp and test files
+server/temp/*
+server/test.wav
